@@ -1,6 +1,5 @@
 .env
 /__pycache__/
-WSL_2023-2024.parquet
 .DS_Store
 __pycache__/
 *.pyc
@@ -12,4 +11,3 @@ __pycache__/
 .env.*
 /older build/
 .DS_Store
-data/WSL_2023-2024.parquet
