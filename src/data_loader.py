@@ -12,12 +12,11 @@ from pathlib import Path
 import pandas as pd
 from statsbombpy import sb
 
-
-def fetch_match_events(m_id):
+'''def fetch_match_events(m_id):
     try:
         return sb.events(match_id=m_id)
     except Exception:
-        return None
+        return None'''
 
 
 def get_wsl_data(filename="WSL_2023-2024.parquet"):
@@ -30,8 +29,8 @@ def get_wsl_data(filename="WSL_2023-2024.parquet"):
 
     print("No file found, connecting to statsbomb API")
     # WSL competition ID and the 2023/2024 season ID
-    comp_id = 37
-    season_id = 281
+    #comp_id = 37
+    #season_id = 281
 
     # matches=sb.matches(competition_id=comp_id, season_id=season_id)
 

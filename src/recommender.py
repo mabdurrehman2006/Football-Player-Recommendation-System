@@ -2,8 +2,6 @@ import pandas as pd
 from sklearn.metrics.pairwise import cosine_similarity
 from sklearn.preprocessing import MinMaxScaler
 
-from src.data_loader import get_wsl_data
-
 
 def filter_data(raw_df):
 

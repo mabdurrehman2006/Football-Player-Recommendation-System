@@ -1,11 +1,10 @@
 from enum import Enum
+
 from fastapi import FastAPI, HTTPException, Query
-from pydantic import BaseModel, Field
+from pydantic import BaseModel
 
 from src.data_loader import get_wsl_data
 from src.recommender import filter_data, get_similar_players
-
-
 
 app = FastAPI(title="WSL recommender API")
 data_df = get_wsl_data()
